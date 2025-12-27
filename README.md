@@ -1,0 +1,1 @@
+Baseline Project Structure to be followed
